@@ -53,7 +53,7 @@ proving the falsehood of an assertion contained in
 This correspondence,
 (with a Preface, to which the title belongs rather than to the Letters,)
 was published in the following year (1701),
-under the title of [.book-title]#The present State of Quakerism in England.
+under the title of [.book-title]#The Present State of Quakerism in England.
 Upon occasion of the Relapse of Samuel Crisp to Quakerism.#
 
 These letters to Samuel Crisp, are as might be expected,
@@ -101,7 +101,7 @@ both in public and private, yet my mind being outward,
 and not waiting in silence upon that Holy Spirit that gave them forth,
 I knew not the Scriptures nor the power of God:
 so then the power of death and darkness ruled in me.
-I had cure of souls, (as they call it,) but was a physician of no value, I knew, indeed,
+I had cure of souls, (as they call it,) but was a physician of no value. I knew, indeed,
 that I had served my time at the university, as apprentices do to a trade;
 and that I had passed the examination and the ceremony
 of ordination--and I thought this would do;
@@ -110,8 +110,8 @@ I knew nothing of it.
 
 I had the care of two parishes committed to me, by the bishop of the diocese,
 but had never any call from God to go and preach to that people.
-So I was like those prophets Jeremiah speaks of, chap, xxiii.
-21, who ran before they were sent, and therefore they could not profit the people at all.
+So I was like those prophets Jeremiah speaks of, (Jer. 23:21,)
+who ran before they were sent, and therefore they could not profit the people at all.
 I was a superstitious bigot--a poor dark creature--a
 hireling--a blind leader of the blind.
 I expected thirty pounds a year for preaching--that was my wages;
@@ -144,7 +144,7 @@ being scattered upon the dark and barren mountains, as sheep without a shepherd;
 wandering from mountain to hill,
 from one form and empty profession of religion to another; even there did he find us,
 and his eye pitied us, and he said to the dry bones, Live;
-for his mercy endures forever.`"
+for his mercy endures forever.
 
 --
 
@@ -182,7 +182,7 @@ for the sake of such a provision;
 you being destitute before.`"
 {footnote-paragraph-split}
 It is pleasant to turn from such a prejudiced,
-ill-conditioned judge, to one whose testimony savour of truth and love.
+ill-conditioned judge, to one whose testimony savours of truth and love.
 Samuel Bownas,
 in an account of a journey which he took in the early part of the year 1702,
 from London to the west of England, on religious service, says,
@@ -225,10 +225,10 @@ I trusted to his kind providence, who knew the sincerity of my heart;
 and I chose rather to be poor and destitute with a good conscience,
 than to have all the riches and honours of the world without it.
 I had found the pearl of great price, and I knew I must sell all to purchase it.
-Truth was my greatest treasure; that was my chiefest joy: '`For,`' as the apostle says,
-'`our rejoicing is this, the testimony of our conscience,
+Truth was my greatest treasure; that was my chiefest joy: "`For,`" as the apostle says,
+"`our rejoicing is this, the testimony of our conscience,
 that in simplicity and godly sincerity, not with fleshly wisdom, but by the grace of God,
-we have conducted ourselves in the world.`'`"
+we have conducted ourselves in the world.`"
 
 --
 
@@ -270,7 +270,7 @@ I received a letter from you, the week before last, which was sent by your uncle
 there were a great many kind expressions in it, and in your sister Clopton`'s likewise.
 I acknowledge myself much obliged to you both, and to the whole family,
 for many repeated kindnesses; and if my school had not engrossed so much of my time,
-I would have taken opportunity to answer my dear friend`'s-letter now,
+I would have taken opportunity to answer my dear friend`'s letter now,
 and upon that account my delay will be the more excusable.
 
 The news you have heard of my late change is really true--I cannot conceal it,
@@ -363,7 +363,7 @@ while I lived in the communion of the national church.
 I thank my God, I can truly say, while I used those prayers,
 I did it with zeal and sincerity, in his fear and dread:
 but still I ceased not my earnest supplication to him in private,
-that he would show me something mere excellent;
+that he would show me something more excellent;
 that I might get a complete victory over all my lusts and passions,
 and might perfect righteousness before him.
 For I found a great many sins and weaknesses daily attending me;
@@ -426,7 +426,7 @@ and while at Bungan school,
 he sent me two books to read that were written against the Quakers;
 one of which was John Faldo`'s, who has been sufficiently exposed for it by William Penn.
 
-While I lived, in London, in that private, retired manner I was just now speaking of,
+While I lived in London, in that private, retired manner I was just now speaking of,
 walking very humbly in the sight of God,
 and having opportunity to reflect upon my past life,
 as I had occasion to be one day at a bookseller`'s shop,
@@ -932,7 +932,7 @@ who for the joy that was set before him, endured the cross, despising the shame,
 and is set down at the right hand of the throne of the majesty in the heavens.
 Strip yourself from the creatures; wean your affections from the world;
 strengthen your hand in God; cleave steadfastly unto him; make him your friend,
-and then you needst not care who is your enemy;
+and then you need not care who is your enemy;
 all the rage of men and devils can never hurt you.
 Hearken unto God; obey his voice; mind the teachings of his Holy Spirit;
 give up yourself entirely to the conduct of it, for its ways are ways of pleasantness,
@@ -968,7 +968,7 @@ and come clean out of Babylon and Egypt,
 and all such things as would let or hinder you in your Christian race.
 Why then should we trifle away our precious minutes?
 Why should we die short of true happiness?
-Let the time past surface us, to have wrought the will of the Gentiles,
+Let the time past suffice us, to have wrought the will of the Gentiles,
 serving various lusts and pleasures, and walking in the vanity of our minds.
 God has borne long with us; his mercy and lovingkindness has been great;
 let us provoke him no longer,
@@ -980,7 +980,7 @@ O that all would taste and see how gracious he is!
 If they would wait upon him in silence, with their minds retired from the world,
 and stayed upon him, they may come to see wonderful things in righteousness;
 the mysteries of God`'s kingdom should be opened and revealed to them,
-yes things which were kept secret from the foundation of the world.
+yes, things which were kept secret from the foundation of the world.
 Such should find true peace and rest to their souls;
 they should find strength administered according to their several needs,
 and grace to help in time of need; yes,
@@ -1078,8 +1078,8 @@ and wait upon God, that they may "`serve him acceptably, with reverence and godl
 For (as the apostle says) our God is a consuming fire.`"
 Those who rush hastily into his presence, without due preparation and watchfulness,
 they offer the sacrifice of fools;
-they do not come up with acceptance on God`'s altar.--Isa.
-9:7. It is said of Nadab and Abihu,
+they do not come up with acceptance on God`'s altar.--Isa. 60:7.
+It is said of Nadab and Abihu,
 that "`they offered strange fire before the Lord, which he commanded them not.
 And there went out fire from the Lord, and devoured them,
 and they died before the Lord.`"--Lev. 10:1-2.
@@ -1087,7 +1087,7 @@ and they died before the Lord.`"--Lev. 10:1-2.
 Let the ungodly and uncircumcised priests and people of the world,
 who on all occasions are so full of their prayers and devotions, consider this:
 they would,
-I am confident be ashamed to appear in that posture before some of their superiors,
+I am confident, be ashamed to appear in that posture before some of their superiors,
 wherein they many times appear before God.
 But, as I said before, they who know God rightly,
 have learned to wait upon him in the silence of all flesh.
@@ -1140,7 +1140,7 @@ ____
 
 How gloriously has the Truth broken forth in this latter age of the world,
 and how has England been favoured with the bright sunshine of the gospel,
-and the revelation of eternal truths I And how has
+and the revelation of eternal truths! And how has
 God waited with much long-suffering and patience,
 to gather this nation to himself!
 How has the word of the Lord been proclaimed in towns and cities,
@@ -1162,7 +1162,7 @@ in the glorious communion and fellowship of the saints in light!
 And O how shily and disdainfully have the poor worldlings and their blind priests--who
 were settled in the earth--looked upon these innocent servants of the Lord!
 And what an outcry have they raised against them! treating them as rogues and vagabonds,
-of whom yet the world was not worthy, and by calling them seducers, and heretics,
+of whom yet the world was not worthy, and calling them seducers, and heretics,
 and blasphemers, and Jesuits, and fools, and madmen,
 and anything that malice or ignorance could suggest!
 And O what flouts and jeers, and stripes, and knocks, and bruises, have they met with,
@@ -1218,8 +1218,8 @@ They may be instruments of much good in their generation,
 if they would zealously and impartially exercise
 that power which they have in their hands;
 otherwise they cannot escape,
-but their condemnation will be great in the day of the Lord, O,
-may the judgments of the Lord,
+but their condemnation will be great in the day of the Lord. O,
+may the judgments of the Lord
 awaken people to a speedy and timely repentance! that they may learn righteousness,
 and know the things that belong to their everlasting peace,
 before they be hid from their eyes, and the wrath of God break forth against them,
@@ -1274,7 +1274,7 @@ and they knew not which way to escape,
 nor where to hide themselves from the fierceness of his indignation,
 who was come and coming to shake terribly the inhabitants of the earth.
 And then many a rotten, hypocritical heart, I believe, was ripped up,
-and the false covering torn, off; men saw their shortness in many things,
+and the false covering torn off; men saw their shortness in many things,
 and were ready to cry to the Lord for mercy; wished they had lived better lives,
 and that instead of talking of Christianity, they had practised it.
 
@@ -1316,7 +1316,7 @@ and worldly interests, with as much eagerness and resolution as ever.
 And is this a time, now when God has so eminently signalized his displeasure against us,
 to plead for sin and imperfection, and strengthen the bands of wickedness,
 and for any to stir up persecution?
-Surely we way find other work to do.
+Surely we may find other work to do.
 What! are not the sins of this nation great enough?
 Is this a time to wink and spare, and daub and bolster up men in their sins?
 What! shall profaneness and the most scandalous immoralities still go unpunished?
@@ -1335,4 +1335,4 @@ and truth and peace, love and good works take place in the earth,
 is the desire of my soul.
 
 [.signed-section-context-close]
-The 15th of Second month, (called April), 1704.
+The 15th of the Second month (called April), 1704.
